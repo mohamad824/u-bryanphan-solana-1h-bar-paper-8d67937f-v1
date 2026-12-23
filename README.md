@@ -1,8 +1,8 @@
 # Breadth-Gated Momentum Rotation
 
-![License](https://img.shields.io/badge/license-MIT-blue)
-![TypeScript](https://img.shields.io/badge/language-TypeScript-blue)
-![make.fun](https://img.shields.io/badge/make.fun-entry-blue)
+[![make.fun · u-bryanphan-solana-1h-bar-paper-8d67937f](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-8d67937f)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/mohamad824/u-bryanphan-solana-1h-bar-paper-8d67937f-v1/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-8d67937f)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/mohamad824/u-bryanphan-solana-1h-bar-paper-8d67937f-v1/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-8d67937f)
 
 A deterministic, market-making-free rotation strategy for the Solana 1H bar replay protocol. It holds at most four liquid tokens, sizes them by inverse recent volatility, and stays in cash or a single defensive name when market breadth is weak.
 
